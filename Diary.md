@@ -1,5 +1,53 @@
 # This is our time line in this project
 
+----------------------------------------------------------
+## Meeting
+### October 17, 2018
+
+![Meeting](https://i.imgur.com/5sYtlE0.png)
+
+To do:
+* create a network animation
+* making inverse kinematics for the animation
+* search for a protector to the player 
+* create a multiplayer lobby
+* adding some magic attacks to the player
+* make the first report which we didn't do from the last meeting :-)
+* fix the grass in the map
+
+next meeting on  November 6, 2018
+
+--------------------------------------------------
+## Coding
+### October 15, 2018
+
+![github](https://i.imgur.com/2JVeBcR.png)
+
+We wrote this diary and selected our player from Mixamo and added the map to the multiplayer.
+
+--------------------------------------------------------
+## Github
+### September 27, 2018
+
+![github](https://techcrunch.com/wp-content/uploads/2010/07/github-logo.png?w=400)
+
+We  opened a repository in github and created our [project Manegment system](https://github.com/montaserja/Treasure_Of_Monsters/projects/1) .
+
+----------------------------------------------------------
+## Meeting
+### September 24, 2018
+
+![Meeting](https://i.imgur.com/5sYtlE0.png)
+
+We discussed what we did and set anothor plan for the next part:
+* open a repository in github
+* select a player character
+* making a diary
+* create a project Management System
+* start to fill the first report
+* adding the multiplayer to the map because we did them seperated
+
+----------------------------------------------------------
 ## creating the multiplayer
 ### September 11, 2018 - September 14, 2018 
 We created our multiplayer (two players) using UNET by making one of the players a server and second a client and sync them together . 
