@@ -14,13 +14,13 @@ We wrote the first report (Offer report).
 ![Meeting](https://i.imgur.com/5sYtlE0.png)
 
 To do:
-* create a network animation
-* making inverse kinematics for the animation
-* search for a protector to the player 
-* create a multiplayer lobby
-* adding some magic attacks to the player
-* make the first report which we didn't do from the last meeting :-)
-* fix the grass in the map
+- [ ] create a network animation
+- [ ] making inverse kinematics for the animation
+- [ ] search for a protector to the player 
+- [ ] create a multiplayer lobby
+- [ ] adding some magic attacks to the player
+- [x] make the first report which we didn't do from the last meeting :-)
+- [ ] fix the grass in the map
 
 next meeting on  November 6, 2018
 
@@ -47,12 +47,12 @@ We  opened a repository in github and created our [project Manegment system](htt
 ![Meeting](https://i.imgur.com/5sYtlE0.png)
 
 We discussed what we did and set anothor plan for the next part:
-* open a repository in github
-* select a player character
-* making a diary
-* create a project Management System
-* start to fill the first report
-* adding the multiplayer to the map because we did them seperated
+- [x] open a repository in github
+- [x] select a player character
+- [x] making a diary
+- [x] create a project Management System
+- [ ] start to fill the first report
+- [x] adding the multiplayer to the map because we did them seperated
 
 ----------------------------------------------------------
 ## creating the multiplayer
@@ -73,8 +73,8 @@ We used the gaia asset to create our game island .
 ![Meeting](https://i.imgur.com/5sYtlE0.png)
 
 Discussed the idea with our moderator and set a plan for what to do next:
-* create the map
-* create the multiplayer and the server
+- [x] create the map
+- [x] create the multiplayer and the server
 
 --------------------------------------------------------------------
 ## Project Idea
