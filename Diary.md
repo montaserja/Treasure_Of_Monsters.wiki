@@ -1,5 +1,11 @@
 # This is our time line in this project
 
+## Documents
+### October 22, 2018
+
+![Docs](https://cdn0.tnwcdn.com/wp-content/blogs.dir/1/files/2011/08/Documents.jpg)
+
+We wrote the first report (Offer report).
 ----------------------------------------------------------
 ## Meeting
 ### October 17, 2018
