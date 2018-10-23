@@ -1,5 +1,11 @@
 # This is our time line in this project
+## Coding
+### October 23, 2018
 
+![github](https://www.bgosoftware.com/blog/wp-content/uploads/2016/03/insidepost_coding.jpg)
+
+create a network animation 
+-------------------------------------------------------------
 ## Documents
 ### October 22, 2018
 
@@ -14,7 +20,7 @@ We wrote the first report (Offer report).
 ![Meeting](https://i.imgur.com/5sYtlE0.png)
 
 To do:
-- [ ] create a network animation
+- [x] create a network animation
 - [ ] making inverse kinematics for the animation
 - [ ] search for a protector to the player 
 - [ ] create a multiplayer lobby
