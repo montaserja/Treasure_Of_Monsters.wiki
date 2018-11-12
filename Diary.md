@@ -1,5 +1,38 @@
 # This is our time line in this project
 ## Coding
+
+## Meeting
+### November 6, 2018
+
+![Meeting](https://i.imgur.com/5sYtlE0.png)
+
+To do:
+- [x] fix the guns section in the first report
+- [x] write an introduction and some explaination in the github readme 
+- [x] filtering the packages in the github(there is some of meta file that we need to remove) 
+- [ ] write an useful remarks in the code
+- [ ] we have a lag problem in the game multiplayer so we need to search how to fix that
+- [ ] continue with creation some attacks and fix all the problems we have in the game and the code
+
+
+next meeting on  November 20, 2018
+
+--------------------------------------------------
+
+### November 1, 2018
+
+![code](https://i.imgur.com/6xUjZkX.png)
+
+we used the realistic effects pack 4 asset to create the fire ball attack
+
+-----------------------------------------------------
+### October 29, 2018
+
+![code](https://i.imgur.com/Ka2QeAK.jpg)
+
+we transformed the character to humanoid and used the inverse kinematics to move the hand of it when protects 
+
+------------------------------------------------
 ### October 23, 2018
 
 ![github](https://www.bgosoftware.com/blog/wp-content/uploads/2016/03/insidepost_coding.jpg)
@@ -22,10 +55,10 @@ We wrote the first report (Offer report).
 
 To do:
 - [x] create a network animation
-- [ ] making inverse kinematics for the animation
-- [ ] search for a protector to the player 
-- [ ] create a multiplayer lobby
-- [ ] adding some magic attacks to the player
+- [x] making inverse kinematics for the animation
+- [x] search for a protector to the player 
+- [x] create a multiplayer lobby
+- [x] adding some magic attacks to the player
 - [x] make the first report which we didn't do from the last meeting :-)
 - [ ] fix the grass in the map
 
