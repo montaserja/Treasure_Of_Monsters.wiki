@@ -1,5 +1,23 @@
 # This is our time line in this project
+
 ## Coding
+### November 12, 2018
+
+![Bug](https://docs.microsoft.com/en-us/windows/desktop/uxguide/images/mess-error-image4.png)
+
+we did not succeed to sync the arm of the character that we used inverse kinematics to move it.  
+
+
+--------------------------------------------------------------
+## Coding
+### November 8, 2018 to November 16,2018
+
+![Bug](https://docs.microsoft.com/en-us/windows/desktop/uxguide/images/mess-error-image4.png)
+
+after an week of searching to fix the lag in the multiplayer we found that the problem is not from the unet multiplayer itself ,it was from our map, our map had a lot of trees and grass and all of them are effects the multiplayer, because of that we removed all the trees and the grass in the map.
+
+
+--------------------------------------------------
 
 ## Meeting
 ### November 6, 2018
