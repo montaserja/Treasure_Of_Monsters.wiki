@@ -1,5 +1,21 @@
 # This is our time line in this project
 
+## Meeting
+### November 27, 2018
+
+![Meeting](https://i.imgur.com/5sYtlE0.png)
+
+To do:
+- [ ] the lag problem that we have is not a network problem its a proflem of rendering so to fix it we need to search the rendering part and reduce the resolution of the game
+- [ ] to fix the inverse kenimatics problem we need to send the position of the protector between all the clients
+- [ ] begin creating the second player
+- [ ] learn the navmesh in unity to create the monsters and add at least one monster to the game
+
+
+next meeting on  December 19, 2018
+
+--------------------------------------------------------------
+
 ## Coding
 ### November 12, 2018
 
@@ -33,7 +49,7 @@ To do:
 - [ ] continue with creation some attacks and fix all the problems we have in the game and the code
 
 
-next meeting on  November 20, 2018
+next meeting on  November 20, 2018(Delayed to November 27, 2018)
 
 --------------------------------------------------
 
