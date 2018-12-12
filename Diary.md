@@ -1,5 +1,13 @@
 # This is our time line in this project
 
+## Coding
+### December 6-12, 2018
+
+![Bug](https://docs.microsoft.com/en-us/windows/desktop/uxguide/images/mess-error-image4.png)
+
+Fixing the player animation and movement bugs.
+
+--------------------------------------------------------------
 ## Meeting
 ### November 27, 2018
 
