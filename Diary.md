@@ -1,5 +1,15 @@
 # This is our time line in this project
 
+
+## Coding
+### December 6-12, 2018
+
+![Coding](https://i.imgur.com/OfrvIRz.png)
+
+make teams in the game (every two players is a team) and created the second player type camera and make his position above the first player so he can look at him from up,and so we created a minimap in the second player screen at the top right.
+
+--------------------------------------------------------------
+
 ## Coding
 ### December 6-12, 2018
 
@@ -16,8 +26,8 @@ Fixing the player animation and movement bugs.
 To do:
 - [ ] the lag problem that we have is not a network problem its a proflem of rendering so to fix it we need to search the rendering part and reduce the resolution of the game
 - [ ] to fix the inverse kenimatics problem we need to send the position of the protector between all the clients
-- [ ] begin creating the second player
-- [ ] learn the navmesh in unity to create the monsters and add at least one monster to the game
+- [x] begin creating the second player
+- [x] learn the navmesh in unity to create the monsters and add at least one monster to the game
 
 
 next meeting on  December 19, 2018
