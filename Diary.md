@@ -1,5 +1,30 @@
 # This is our time line in this project
 
+## Meeting
+### January 2, 2019
+
+![Meeting](https://i.imgur.com/5sYtlE0.png)
+
+To do:
+- [x] we couldn't swap the players characters because when we destroing the player we kick him out of the game :-)
+- [x] the houses are created correctly with all the players but we need to stright the land at the bottom of the house.
+- [x] change the stairs of the house.
+
+
+next meeting on  January 24, 2019
+
+--------------------------------------------------------------
+
+## Coding
+### December 23-30, 2018
+
+![Coding](https://docs.microsoft.com/en-us/windows/desktop/uxguide/images/mess-error-image4.png)
+
+begin working on swaping the players characters when the first player dies but we did not succeed!!! 
+
+
+--------------------------------------------------------------
+
 ## Coding
 ### December 23-28, 2018
 
