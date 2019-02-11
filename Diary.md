@@ -1,5 +1,25 @@
 # This is our time line in this project
 
+## Coding
+### December 23-28, 2018
+
+![Coding](https://i.imgur.com/qmmFYcG.png)
+
+1) creating the house,and generate 10 houses randomly in the map and updating it from the server to all the clients. 
+2) solve the fire attack bug,adding the fire attack animation.
+
+
+--------------------------------------------------------------
+
+## Coding
+### December 23-24, 2018
+
+![Coding](https://i.imgur.com/jaB67GS.png)
+
+make the players choosing their teams from the lobby
+
+--------------------------------------------------------------
+
 ## Meeting
 ### December 19, 2018
 
