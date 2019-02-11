@@ -1,5 +1,40 @@
 # This is our time line in this project
 
+## Meeting
+### December 19, 2018
+
+![Meeting](https://i.imgur.com/5sYtlE0.png)
+
+To do:
+- [x] make the players Choosing their teams from the lobby scene.
+- [x] create the houses and change their position randomly every match.
+- [x] switch between the players when the first player dies.
+- [x] add animation when the player attacks
+- [x] each player sees the fire moves parallel by his cam and this is a bug that we need to solve.
+- [x] the monster is following the player in a stright way when he see him but it cant get out of the house when the player run so we need to use a navemesh.
+
+next meeting on  January 2, 2019
+
+--------------------------------------------------------------
+
+## Coding
+### December 17, 2018
+
+![Coding](https://i.imgur.com/2b9CfoK.png)
+
+To reduce the lag problem we checked the profiler(which displayed in the image above) of the unity and we found that rendering is the most thing that effect the FBS , so we used the GPU to draw the Objects that we have in the game.
+This was not the perfect solution buف it improved the FBS .
+
+--------------------------------------------------------------
+
+## Coding
+### December 17, 2018
+
+![Coding](https://i.imgur.com/0ZL0jNZ.png)
+
+begin working on the fire monster,by making him follow the player and add a fire attack to him.
+
+--------------------------------------------------------------
 
 ## Coding
 ### December 6-12, 2018
@@ -24,7 +59,7 @@ Fixing the player animation and movement bugs.
 ![Meeting](https://i.imgur.com/5sYtlE0.png)
 
 To do:
-- [ ] the lag problem that we have is not a network problem its a proflem of rendering so to fix it we need to search the rendering part and reduce the resolution of the game
+- [x] the lag problem that we have is not a network problem its a proflem of rendering so to fix it we need to search the rendering part and reduce the resolution of the game
 - [ ] to fix the inverse kenimatics problem we need to send the position of the protector between all the clients
 - [x] begin creating the second player
 - [x] learn the navmesh in unity to create the monsters and add at least one monster to the game
