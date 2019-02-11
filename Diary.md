@@ -1,5 +1,12 @@
 # This is our time line in this project
 
+## Coding
+### January 28, 2019
+
+changing the map at all the clients.
+
+--------------------------------------------------------------
+
 ## Meeting
 ### January 24, 2019
 
