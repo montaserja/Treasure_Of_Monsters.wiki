@@ -1,6 +1,35 @@
 # This is our time line in this project
 
 ## Meeting
+### January 24, 2019
+
+![Meeting](https://i.imgur.com/5sYtlE0.png)
+
+To do:
+- [x] to update the land to all the clients ,the server need to wait until all of the players enters then changing the land.
+- [x] solve the bugs.
+- [x] begin with the alpha-report.
+
+
+next meeting on  January 24, 2019
+
+--------------------------------------------------------------
+
+## Coding
+### January 14-20, 2019
+
+straight the land beneath the houses but this is working just on the server ,the rest of the client are not seeing this.(we do all of this in a command and Rpc function)
+
+--------------------------------------------------------------
+
+## Coding
+### January 12-17, 2019
+
+swaping the players characters by creating a new gameobject for each player and changing their authentication to them ,after that we destroys the old gameobjects.
+
+--------------------------------------------------------------
+
+## Meeting
 ### January 2, 2019
 
 ![Meeting](https://i.imgur.com/5sYtlE0.png)
