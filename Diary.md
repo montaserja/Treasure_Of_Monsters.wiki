@@ -1,5 +1,61 @@
 # This is our time line in this project
 
+## Meeting
+### March 12, 2019
+
+![Meeting](https://i.imgur.com/5sYtlE0.png)
+
+To do:
+- [x] we found a bug in the fire monster ,the bug is each player runs the monster script separately , so we need to make the server who runs it.
+- [ ] the protector inverse kenimatics still not working on multiplayer --> the next solution is to make all its function in the lateUpdate so the uptade would not affect it and use something called blentry.
+- [x] start giving the second player something to do.
+- [x] create a minimap.
+- [x] create the other elements that the player would use to attack(the other attacks)
+
+
+next meeting on  March 12, 2019
+
+--------------------------------------------------------------
+
+## Vacation
+### February 22-10 March, 2018
+
+![Docs](https://cdn.insuremytrip.com/resources/img/3605/thumbnail/600x600-cropx50%25y50%25/finding-your-perfect-cruise-vacation.jpg)
+
+We had Exams at this time wish luck to us 👍 💯 .
+
+----------------------------------------------------------
+
+## Documents
+### February 15-22, 2018
+
+![Docs](https://cdn0.tnwcdn.com/wp-content/blogs.dir/1/files/2011/08/Documents.jpg)
+
+We wrote the alpha report.
+
+----------------------------------------------------------
+
+## Meeting
+### January 24, 2019
+
+![Meeting](https://i.imgur.com/5sYtlE0.png)
+
+To do:
+- [x] to change the sound of the fire attack.
+- [ ] the protector inverse kenimatics still not working on multiplayer so we need to search one more time to solve and solve the problem (check if the network animator affects on it or not).
+- [x] begin with the alpha-report our moderator gave us some tips about that.
+
+next meeting on  March 12, 2019
+
+--------------------------------------------------------------
+
+## Coding
+### February 2, 2019
+
+fixed the character runing animation.
+
+--------------------------------------------------------------
+
 ## Coding
 ### January 28, 2019
 
