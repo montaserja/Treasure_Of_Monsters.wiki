@@ -1,5 +1,88 @@
 # This is our time line in this project
 
+## Coding
+### May 7, 2019
+
+![Coding](https://i.imgur.com/9Mr6lmz.png)
+
+created the truesure and when the player reach we run an animation an open the box still we need to finish the game.
+
+--------------------------------------------------------------
+## Coding
+### May 2-5, 2019
+![Coding](https://i.imgur.com/DlRqMSp.png)
+
+we created two more small monsters and destribute 20 form each one of them in the map.
+
+--------------------------------------------------------------
+
+## Coding
+### April 20-28, 2019
+
+![Coding](https://i.imgur.com/jetZk22.png)
+
+create the protector wall (the second player can build a wall in 20 meters so that he can defend his partner).
+but still we need to create a power up that suits this defender and create three types of defender.
+
+--------------------------------------------------------------
+
+## Coding
+### April 15-20, 2019
+
+![Coding](https://i.imgur.com/YiFsG1p.png)
+
+creation the powerups and distribute them in the map.
+
+--------------------------------------------------------------
+
+## Meeting
+### March 12, 2019
+
+![Meeting](https://i.imgur.com/5sYtlE0.png)
+
+To do:
+- [x] create a power ups for the player and let the second player to decide wich attack can do.
+- [x] lets change the protector to be building a wall to defend and give this to the second player.
+- [x] create two or three small types of monsters in the map.
+- [x] create the truesure and the game logic.
+
+
+next meeting on  May 13, 2019
+
+--------------------------------------------------------------
+
+## Coding
+### March 25-10 April, 2019
+
+![Coding](https://docs.microsoft.com/en-us/windows/desktop/uxguide/images/mess-error-image4.png)
+
+The inverse kenimatics is not working ,we are desperate of it and we need another plan. 
+
+--------------------------------------------------------------
+
+## Coding
+### March 25-5 April, 2019
+
+work on the player attacks >>> create water and electrical attacks.
+
+--------------------------------------------------------------
+
+## Coding
+### March 16-25, 2019
+
+![Coding](https://i.imgur.com/mPnxDOV.png)
+
+create the spider(electric monster) and the water Monster. 
+
+--------------------------------------------------------------
+
+## Coding
+### March 15, 2019
+
+fixed the fire monster bug.
+
+--------------------------------------------------------------
+
 ## Meeting
 ### March 12, 2019
 
@@ -9,16 +92,15 @@ To do:
 - [x] we found a bug in the fire monster ,the bug is each player runs the monster script separately , so we need to make the server who runs it.
 - [ ] the protector inverse kenimatics still not working on multiplayer --> the next solution is to make all its function in the lateUpdate so the uptade would not affect it and use something called blentry.
 - [x] start giving the second player something to do.
-- [x] create a minimap.
 - [x] create the other elements that the player would use to attack(the other attacks)
 
 
-next meeting on  March 12, 2019
+next meeting on  April 10, 2019
 
 --------------------------------------------------------------
 
 ## Vacation
-### February 22-10 March, 2018
+### February 22-10 March, 2019
 
 ![Docs](https://cdn.insuremytrip.com/resources/img/3605/thumbnail/600x600-cropx50%25y50%25/finding-your-perfect-cruise-vacation.jpg)
 
@@ -27,7 +109,7 @@ We had Exams at this time wish luck to us 👍 💯 .
 ----------------------------------------------------------
 
 ## Documents
-### February 15-22, 2018
+### February 15-22, 2019
 
 ![Docs](https://cdn0.tnwcdn.com/wp-content/blogs.dir/1/files/2011/08/Documents.jpg)
 
