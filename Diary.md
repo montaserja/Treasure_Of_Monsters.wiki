@@ -5,7 +5,7 @@
 
 ![Coding](https://i.imgur.com/9Mr6lmz.png)
 
-created the truesure and when the player reach we run an animation an open the box still we need to finish the game.
+created the truesure and when the player reach we run and animation an open the box still we need to finish the game.
 
 --------------------------------------------------------------
 ## Coding
