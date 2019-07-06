@@ -1,5 +1,19 @@
 # This is our time line in this project
 
+## Reports
+### June 10, 2019-June 30, 2019
+
+writing the final report and creating videos for the final presentation.
+
+--------------------------------------------------------------
+
+## Coding
+### May 10, 2019-June 10, 2019
+
+checking the game and fixing the bugs that we found.
+
+--------------------------------------------------------------
+
 ## Coding
 ### May 7, 2019
 
@@ -8,6 +22,7 @@
 created the truesure and when the player reach we run and animation an open the box still we need to finish the game.
 
 --------------------------------------------------------------
+
 ## Coding
 ### May 2-5, 2019
 ![Coding](https://i.imgur.com/DlRqMSp.png)
